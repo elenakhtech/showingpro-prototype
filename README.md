@@ -2,9 +2,9 @@
 
 A clickable mobile app prototype, designed with **Figma Make** (Figma's AI design tool), that lets home buyers browse listings and book a showing instantly, with no calls or texts.
 
-**[▶ Try the live prototype](PASTE-YOUR-FIGMA-SITE-LINK-HERE)** (best on a phone)
+**[▶ Try the live prototype](https://debug-yield-94379918.figma.site)** (best on a phone)
 
-![ShowingPro screens: Browse, Listing Detail, Confirmation](images/cover.png)
+![ShowingPro screens: Browse, Listing Detail, Confirmation](cover.png)
 
 *All listings, agents and addresses are fictional. Home photos are AI-generated.*
 
